@@ -3,7 +3,9 @@ So... here we're gonna talk about the **ASS** of the robot...
 Yeah, I know how it sounds but... I swear it was completely unintentional.
 The [**Ackerman Steering System aka ASS**](https://en.wikipedia.org/wiki/Ackermann_steering_geometry) is the system that allow the front wheels to turn like a real car, this type of steering is required for the competition. 
 
-Develop it, was a big problem, because i don't know a shit about mechanical design or cars, so I spend like a month testing different models, designs and positions for the parts and I was unable to get a design that feels good to me, but yesterday I bought a new 3D printer and when it arrived to my house I got inspired, I just sat on the chair and started to design, I didn't stop till the 2 A.M. and those are the results:
+Designing it was a real challenge. Honestly, I didn’t know the first thing about mechanical design or cars. I spent nearly a month testing out different models, layouts, and part placements, but nothing ever felt quite right. I just couldn’t get a design that clicked with me.
+
+Then, yesterday, everything changed. I bought a new 3D printer, and the moment it arrived, something shifted. Inspiration hit hard. I dropped into my chair and started designing—and I didn’t stop. I worked straight through until 2 a.m., totally immersed. And now… these are the results.
 
 <img src="https://github.com/hazielcampos/octoneer_wro2025/blob/main/assets/mechanics/steering_system/close_view.png" alt="ASS of the robot" width="500"/>
 <img src="https://github.com/hazielcampos/octoneer_wro2025/blob/main/assets/mechanics/steering_system/distant_view.PNG" alt="ASS of the robot" width="500"/>

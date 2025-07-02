@@ -1,5 +1,3 @@
-# Ackerman Steering System (ASS) for the Robot
-
 So... here we're gonna talk about the **ASS** of the robot...
 
 Yeah, I know how it sounds but... I swear it was completely unintentional.
